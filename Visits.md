@@ -1,4 +1,3 @@
-## Visits
 ### Insert a visit
 `POST /visits`
 
