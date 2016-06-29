@@ -1,4 +1,3 @@
-## Locations
 ### Get all locations
 `GET /locations`
 
