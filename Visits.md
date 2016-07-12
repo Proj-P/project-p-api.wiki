@@ -67,6 +67,8 @@ Content-Type: application/json
 ### Get all visits in a certain period
 `GET /visits/:from/:to`
 
+_Date format is `YYYY-MM-DD`_
+
 ##### Response
 ```
 Status: 200 OK
