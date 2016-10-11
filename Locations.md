@@ -110,7 +110,7 @@ Content-Type: application/json
 ```
 
 ### Toggle the status of a location
-`PUT /locations/:location_id/toggle`
+`PUT /locations/toggle`
 
 ##### Response
 ```
