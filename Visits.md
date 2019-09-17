@@ -13,6 +13,20 @@ Status: 201 Created
 Content-Type: application/json
 ```
 
+```
+{
+  "code": 201,
+  "message": "Visit 2 has been uploaded successfully.",
+  "visit": {
+    "duration": 40,
+    "end_time": "Mon, 09 Sep 2019 11:46:32 GMT",
+    "id": 2,
+    "location_id": 1,
+    "start_time": "Mon, 09 Sep 2019 11:45:52 GMT"
+  }
+}
+```
+
 ### Get all visits
 `GET /visits`
 
@@ -23,24 +37,22 @@ Content-Type: application/json
 ```
 
 ```
-{
-  "data": [
-    {
-      "duration": 189,
-      "end_time": "Wed, 22 Jun 2016 14:34:50 GMT",
-      "id": 1,
-      "location_id": 2,
-      "start_time": "Wed, 22 Jun 2016 14:31:41 GMT"
-    },
-    {
-      "duration": 86,
-      "end_time": "Wed, 22 Jun 2016 14:37:48 GMT",
-      "id": 2,
-      "location_id": 2,
-      "start_time": "Wed, 22 Jun 2016 14:36:22 GMT"
-    }
-  ]
-}
+[
+  {
+    "duration": 10,
+    "end_time": "Mon, 09 Sep 2019 11:45:32 GMT",
+    "id": 1,
+    "location_id": 1,
+    "start_time": "Mon, 09 Sep 2019 11:45:22 GMT"
+  },
+  {
+    "duration": 40,
+    "end_time": "Mon, 09 Sep 2019 11:46:32 GMT",
+    "id": 2,
+    "location_id": 1,
+    "start_time": "Mon, 09 Sep 2019 11:45:52 GMT"
+  }
+]
 ```
 
 ### Get a visit
@@ -54,13 +66,11 @@ Content-Type: application/json
 
 ```
 {
-  "data": {
-      "duration": 189,
-      "end_time": "Wed, 22 Jun 2016 14:34:50 GMT",
-      "id": 1,
-      "location_id": 2,
-      "start_time": "Wed, 22 Jun 2016 14:31:41 GMT"
-    }
+  "duration": 19,
+  "end_time": "Tue, 10 Sep 2019 12:23:32 GMT",
+  "id": 3,
+  "location_id": 1,
+  "start_time": "Tue, 10 Sep 2019 12:23:13 GMT"
 }
 ```
 
@@ -76,24 +86,22 @@ Content-Type: application/json
 ```
 
 ```
-{
-  "data": [
-    {
-      "duration": 189,
-      "end_time": "Wed, 22 Jun 2016 14:34:50 GMT",
-      "id": 1,
-      "location_id": 2,
-      "start_time": "Wed, 22 Jun 2016 14:31:41 GMT"
-    },
-    {
-      "duration": 86,
-      "end_time": "Wed, 22 Jun 2016 14:37:48 GMT",
-      "id": 2,
-      "location_id": 2,
-      "start_time": "Wed, 22 Jun 2016 14:36:22 GMT"
-    }
-  ]
-}
+[
+  {
+    "duration": 10,
+    "end_time": "Mon, 09 Sep 2019 11:45:32 GMT",
+    "id": 1,
+    "location_id": 1,
+    "start_time": "Mon, 09 Sep 2019 11:45:22 GMT"
+  },
+  {
+    "duration": 40,
+    "end_time": "Mon, 09 Sep 2019 11:46:32 GMT",
+    "id": 2,
+    "location_id": 1,
+    "start_time": "Mon, 09 Sep 2019 11:45:52 GMT"
+  }
+]
 ```
 
 ### Get all visits from the past day
@@ -106,22 +114,20 @@ Content-Type: application/json
 ```
 
 ```
-{
-  "data": [
-    {
-      "duration": 189,
-      "end_time": "Wed, 22 Jun 2016 14:34:50 GMT",
-      "id": 1,
-      "location_id": 2,
-      "start_time": "Wed, 22 Jun 2016 14:31:41 GMT"
-    },
-    {
-      "duration": 86,
-      "end_time": "Wed, 22 Jun 2016 14:37:48 GMT",
-      "id": 2,
-      "location_id": 2,
-      "start_time": "Wed, 22 Jun 2016 14:36:22 GMT"
-    }
-  ]
-}
+[
+  {
+    "duration": 10,
+    "end_time": "Mon, 09 Sep 2019 11:45:32 GMT",
+    "id": 1,
+    "location_id": 1,
+    "start_time": "Mon, 09 Sep 2019 11:45:22 GMT"
+  },
+  {
+    "duration": 40,
+    "end_time": "Mon, 09 Sep 2019 11:46:32 GMT",
+    "id": 2,
+    "location_id": 1,
+    "start_time": "Mon, 09 Sep 2019 11:45:52 GMT"
+  }
+]
 ```
