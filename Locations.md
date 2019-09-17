@@ -8,24 +8,22 @@ Content-Type: application/json
 ```
 
 ```
-{
-  "data": [
-    {
-      "average_duration": 246.14285714285714,
-      "changed_at": "Fri, 17 Jun 2016 03:39:59 GMT",
-      "id": 1,
-      "name": "Toilet downstairs",
-      "occupied": false
-    },
-    {
-      "average_duration": 131.6590909090909,
-      "changed_at": "Fri, 17 Jun 2016 10:24:39 GMT",
-      "id": 2,
-      "name": "Toilet upstairs",
-      "occupied": false
-    }
-  ]
-}
+[
+  {
+    "average_duration": 146.2941176470588,
+    "changed_at": "Thu, 12 Sep 2019 17:10:57 GMT",
+    "id": 1,
+    "name": "office toilet upstairs",
+    "occupied": false
+  },
+  {
+    "average_duration": 126.2941176470588,
+    "changed_at": "Thu, 12 Sep 2019 17:10:57 GMT",
+    "id": 1,
+    "name": "office toilet downstairs",
+    "occupied": false
+  }
+]
 ```
 
 ### Get a location
@@ -59,24 +57,22 @@ Content-Type: application/json
 ```
 
 ```
-{
-  "data": [
-    {
-      "duration": 189,
-      "end_time": "Wed, 22 Jun 2016 14:34:50 GMT",
-      "id": 1,
-      "location_id": 2,
-      "start_time": "Wed, 22 Jun 2016 14:31:41 GMT"
-    },
-    {
-      "duration": 86,
-      "end_time": "Wed, 22 Jun 2016 14:37:48 GMT",
-      "id": 2,
-      "location_id": 2,
-      "start_time": "Wed, 22 Jun 2016 14:36:22 GMT"
-    }
-  ]
-}
+[
+  {
+    "duration": 10,
+    "end_time": "Mon, 09 Sep 2019 11:45:32 GMT",
+    "id": 1,
+    "location_id": 1,
+    "start_time": "Mon, 09 Sep 2019 11:45:22 GMT"
+  },
+  {
+    "duration": 40,
+    "end_time": "Mon, 09 Sep 2019 11:46:32 GMT",
+    "id": 2,
+    "location_id": 1,
+    "start_time": "Mon, 09 Sep 2019 11:45:52 GMT"
+  }
+]
 ```
 
 ### Get all visits by location id in a certain period
@@ -89,31 +85,43 @@ Content-Type: application/json
 ```
 
 ```
-{
-  "data": [
-    {
-      "duration": 189,
-      "end_time": "Wed, 22 Jun 2016 14:34:50 GMT",
-      "id": 1,
-      "location_id": 2,
-      "start_time": "Wed, 22 Jun 2016 14:31:41 GMT"
-    },
-    {
-      "duration": 86,
-      "end_time": "Wed, 22 Jun 2016 14:37:48 GMT",
-      "id": 2,
-      "location_id": 2,
-      "start_time": "Wed, 22 Jun 2016 14:36:22 GMT"
-    }
-  ]
-}
+[
+  {
+    "duration": 10,
+    "end_time": "Mon, 09 Sep 2019 11:45:32 GMT",
+    "id": 1,
+    "location_id": 1,
+    "start_time": "Mon, 09 Sep 2019 11:45:22 GMT"
+  },
+  {
+    "duration": 40,
+    "end_time": "Mon, 09 Sep 2019 11:46:32 GMT",
+    "id": 2,
+    "location_id": 1,
+    "start_time": "Mon, 09 Sep 2019 11:45:52 GMT"
+  }
+]
 ```
 
-### Toggle the status of a location
-`PUT /locations/toggle`
+### Set the status of a location
+`PUT /status`
 
 ##### Response
 ```
-Status: 204 No Content
+Status: 200 Success
 Content-Type: application/json
+```
+
+```
+{
+    "code": 200,
+    "location": {
+        "average_duration": 36.857142857142854,
+        "changed_at": "Tue, 10 Sep 2019 15:42:44 GMT",
+        "id": 1,
+        "name": "office",
+        "occupied": false
+    },
+    "message": "Location 1 updated succesfully."
+}
 ```
